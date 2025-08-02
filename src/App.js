@@ -7,6 +7,7 @@ import WhySpectra from "./components/WhySpectra";
 import HowItWorks from "./components/HowItWorks";
 import Auth from "./pages/Auth";
 import Dashboard from "./components/Dashboard";
+import Deployments from "./pages/Deployments";
 // import PrivateRoute from "./pages/protectRoute/PrivateRoutes";
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
       <Routes>
         
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="deployments" element={<Deployments />} />
 
         <Route path="/" element={
           <>
